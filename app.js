@@ -30,6 +30,10 @@ document.getElementById("craftTask").addEventListener("submit", async (e) => {
     const task = await craftNote(dados);
     const pull = await pullTask(task);
     const view = await viewNotes();
+    const form = document.getElementById("craftTask");
+    form.reset();
+    const noteContainer = document.getElementById("craftTask");
+    noteContainer.style.display = "none";
   } catch (error) {
     console.log(error);
   }
